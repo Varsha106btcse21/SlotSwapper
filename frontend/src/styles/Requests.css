@@ -1,0 +1,110 @@
+.requests-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 20px;
+}
+
+.requests-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.requests-header h1 {
+  color: #333;
+  font-size: 2.5rem;
+}
+
+.requests-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.requests-section h2 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.request-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.request-info h4 {
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.slot-details {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.slot-offered, .slot-requested {
+  flex: 1;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.swap-arrow {
+  font-size: 1.5rem;
+  color: #666;
+}
+
+.requester-info {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.request-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.request-status {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.status-pending {
+  color: #ffc107;
+}
+
+.status-accepted {
+  color: #28a745;
+}
+
+.status-rejected {
+  color: #dc3545;
+}
+
+.no-requests {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .requests-sections {
+    grid-template-columns: 1fr;
+  }
+  
+  .slot-details {
+    flex-direction: column;
+  }
+  
+  .swap-arrow {
+    transform: rotate(90deg);
+  }
+}
